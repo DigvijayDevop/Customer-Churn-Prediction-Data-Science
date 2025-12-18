@@ -1,0 +1,501 @@
+CustomerID,Tenure_Months,Monthly_Charges,Total_Charges,Contract_Type,Internet_Service,Payment_Method,Churn
+1,39,3274,72728,Two Year,Fiber,UPI,0
+2,52,2482,170088,One Year,DSL,Credit Card,1
+3,29,1353,16246,Month-to-Month,DSL,Debit Card,0
+4,15,4646,181630,Month-to-Month,None,Debit Card,0
+5,43,4236,154453,Month-to-Month,None,UPI,0
+6,8,4269,132796,Two Year,Fiber,Credit Card,0
+7,21,1074,172527,One Year,DSL,Debit Card,0
+8,39,3761,97263,Two Year,DSL,UPI,1
+9,58,1648,140090,Two Year,None,Debit Card,0
+10,19,2215,16302,One Year,DSL,Net Banking,0
+11,23,4354,72506,Two Year,DSL,UPI,1
+12,11,2991,46157,One Year,DSL,Credit Card,0
+13,11,3160,59917,Month-to-Month,None,Credit Card,1
+14,24,3624,101646,One Year,Fiber,Credit Card,0
+15,53,3551,88122,Month-to-Month,Fiber,Credit Card,0
+16,36,504,29519,Two Year,DSL,Debit Card,0
+17,40,1376,192891,Two Year,Fiber,Debit Card,0
+18,24,1491,85910,Month-to-Month,None,Credit Card,1
+19,3,4642,125430,Two Year,None,Credit Card,0
+20,22,4864,76324,One Year,Fiber,Credit Card,0
+21,53,4965,10408,Month-to-Month,Fiber,Debit Card,0
+22,2,1135,64379,Two Year,DSL,Credit Card,0
+23,24,2193,30053,Month-to-Month,Fiber,Credit Card,1
+24,44,2182,145518,One Year,DSL,Net Banking,0
+25,30,619,136994,One Year,DSL,Net Banking,0
+26,38,1330,103723,Two Year,None,Credit Card,1
+27,2,4175,56356,One Year,None,UPI,0
+28,21,1869,15789,Month-to-Month,None,Credit Card,1
+29,33,1240,102720,One Year,None,Net Banking,0
+30,12,616,71656,Month-to-Month,Fiber,UPI,0
+31,58,3338,49028,Month-to-Month,None,UPI,0
+32,22,1650,69484,One Year,Fiber,Credit Card,1
+33,44,2431,37154,Two Year,None,Net Banking,1
+34,25,1512,7336,One Year,Fiber,Net Banking,0
+35,49,2164,108677,Month-to-Month,DSL,UPI,0
+36,27,1581,72779,Month-to-Month,Fiber,Credit Card,0
+37,59,1012,24029,One Year,Fiber,Debit Card,0
+38,42,3349,64201,Two Year,None,Debit Card,0
+39,28,1059,37265,Two Year,Fiber,Net Banking,1
+40,16,4172,107916,Month-to-Month,DSL,Debit Card,0
+41,15,3843,179944,Month-to-Month,DSL,Net Banking,0
+42,47,4570,51197,Two Year,None,Net Banking,0
+43,51,1970,130733,One Year,DSL,Net Banking,0
+44,44,1080,191252,Month-to-Month,Fiber,Debit Card,0
+45,55,2794,159782,Month-to-Month,DSL,Net Banking,0
+46,52,3647,165558,Two Year,None,UPI,1
+47,57,4749,76907,One Year,Fiber,Credit Card,0
+48,3,2179,133876,Two Year,None,Credit Card,0
+49,37,4006,69435,One Year,Fiber,Net Banking,0
+50,51,3244,45631,One Year,DSL,Credit Card,1
+51,7,3856,134038,One Year,None,Debit Card,1
+52,21,4545,25103,Month-to-Month,None,Debit Card,0
+53,9,1743,69772,Two Year,Fiber,Credit Card,1
+54,39,3618,131108,Two Year,None,Debit Card,0
+55,18,2641,19382,One Year,Fiber,Credit Card,0
+56,4,3559,89291,Month-to-Month,Fiber,Credit Card,0
+57,25,3459,106195,Month-to-Month,Fiber,Credit Card,0
+58,14,2765,139828,Two Year,Fiber,Net Banking,0
+59,50,2979,25609,Month-to-Month,DSL,Credit Card,1
+60,58,2135,152550,Month-to-Month,Fiber,Net Banking,1
+61,9,2257,175738,One Year,None,Credit Card,0
+62,26,4952,80683,Month-to-Month,DSL,Credit Card,0
+63,53,2570,129714,One Year,None,Credit Card,0
+64,2,3349,135330,Two Year,DSL,Debit Card,0
+65,20,3751,76315,Month-to-Month,Fiber,Net Banking,0
+66,28,4230,82834,Two Year,DSL,Net Banking,0
+67,47,2989,131205,Two Year,DSL,Credit Card,0
+68,7,2131,19153,Month-to-Month,None,Credit Card,1
+69,44,3316,81325,Month-to-Month,None,Debit Card,0
+70,8,1515,149071,Two Year,Fiber,Debit Card,0
+71,47,1848,60318,Month-to-Month,DSL,Debit Card,1
+72,35,3587,136886,One Year,DSL,Net Banking,0
+73,14,3339,120033,One Year,DSL,Net Banking,0
+74,17,835,81077,Month-to-Month,Fiber,Net Banking,0
+75,36,1395,95474,Two Year,Fiber,Credit Card,0
+76,50,4046,138515,Month-to-Month,Fiber,Net Banking,1
+77,40,1351,78319,Month-to-Month,Fiber,UPI,0
+78,4,2187,130885,Two Year,Fiber,UPI,0
+79,2,2431,114777,Two Year,None,Debit Card,1
+80,6,4246,22368,One Year,DSL,Net Banking,1
+81,54,2927,151400,Two Year,DSL,UPI,1
+82,42,2068,193014,One Year,DSL,Debit Card,0
+83,4,4500,96751,Two Year,DSL,Net Banking,0
+84,54,3238,32306,Month-to-Month,DSL,Credit Card,1
+85,29,3998,175987,One Year,DSL,UPI,1
+86,18,4413,42219,One Year,DSL,Credit Card,0
+87,26,1566,65279,One Year,DSL,Net Banking,0
+88,44,4880,58028,Month-to-Month,None,UPI,0
+89,34,2944,109263,Month-to-Month,DSL,Net Banking,1
+90,10,4607,5126,Month-to-Month,None,Credit Card,0
+91,36,3873,57329,Month-to-Month,Fiber,UPI,0
+92,14,4469,32632,Month-to-Month,DSL,Credit Card,0
+93,31,3046,114945,One Year,Fiber,Net Banking,0
+94,48,1253,60176,Month-to-Month,Fiber,Net Banking,1
+95,15,2582,180399,One Year,Fiber,Credit Card,0
+96,8,3274,139869,Month-to-Month,None,UPI,1
+97,14,3396,183954,Two Year,Fiber,Credit Card,1
+98,23,4685,149790,One Year,Fiber,Net Banking,0
+99,57,1275,39560,Two Year,Fiber,Credit Card,0
+100,40,2125,81589,One Year,DSL,Net Banking,0
+101,21,3569,27116,Two Year,DSL,Credit Card,1
+102,16,917,172316,Month-to-Month,None,UPI,0
+103,45,614,137717,Month-to-Month,None,UPI,0
+104,18,1116,183595,Month-to-Month,DSL,Credit Card,1
+105,47,4474,129085,One Year,None,Credit Card,0
+106,53,3767,122718,Two Year,DSL,UPI,1
+107,24,1325,24256,Month-to-Month,Fiber,Net Banking,0
+108,26,2016,105158,Two Year,Fiber,UPI,0
+109,25,3646,189245,Two Year,None,Net Banking,0
+110,45,912,173502,Month-to-Month,DSL,Credit Card,1
+111,41,1228,175354,Month-to-Month,DSL,Credit Card,0
+112,29,3848,124719,Two Year,None,Net Banking,1
+113,15,3308,199446,Month-to-Month,DSL,Credit Card,1
+114,45,1175,73244,Month-to-Month,Fiber,Net Banking,0
+115,1,3965,147766,Month-to-Month,None,Debit Card,1
+116,25,3004,61264,One Year,None,UPI,0
+117,7,3467,62545,Two Year,DSL,Debit Card,0
+118,9,3286,44224,Two Year,None,Net Banking,0
+119,24,1622,102945,One Year,DSL,UPI,1
+120,1,4579,18224,Two Year,DSL,Net Banking,0
+121,44,2071,45738,Month-to-Month,DSL,UPI,0
+122,8,2643,161222,Two Year,DSL,UPI,0
+123,24,2187,68731,Month-to-Month,DSL,UPI,0
+124,11,4632,185760,One Year,None,UPI,0
+125,51,4351,144649,Month-to-Month,Fiber,Net Banking,1
+126,17,3940,13070,Two Year,Fiber,UPI,1
+127,8,4266,131161,Two Year,None,UPI,0
+128,35,2826,13666,Two Year,None,Debit Card,1
+129,35,3414,62761,One Year,Fiber,Credit Card,0
+130,33,4452,41368,One Year,Fiber,Credit Card,1
+131,59,1095,142855,Two Year,Fiber,Debit Card,0
+132,5,1228,46914,Month-to-Month,Fiber,Debit Card,0
+133,42,1865,132738,One Year,Fiber,Net Banking,0
+134,39,4992,72526,Two Year,DSL,Net Banking,1
+135,58,1198,181837,Two Year,None,Net Banking,0
+136,41,895,24956,One Year,DSL,Debit Card,0
+137,28,4671,51240,One Year,Fiber,Debit Card,0
+138,7,4860,126008,One Year,Fiber,UPI,0
+139,9,3002,173220,Month-to-Month,Fiber,Net Banking,0
+140,8,2319,99270,Month-to-Month,DSL,Net Banking,1
+141,12,1217,9757,Two Year,DSL,Net Banking,1
+142,34,3282,24097,One Year,Fiber,Credit Card,0
+143,33,4077,146467,Month-to-Month,DSL,UPI,1
+144,48,643,152313,One Year,DSL,Net Banking,0
+145,55,3640,108892,Two Year,Fiber,Net Banking,1
+146,23,4991,163768,Month-to-Month,DSL,Net Banking,1
+147,24,3438,75480,Month-to-Month,None,Credit Card,0
+148,37,4136,51163,Month-to-Month,None,Credit Card,1
+149,35,3722,24816,Two Year,None,Debit Card,0
+150,44,1667,185912,One Year,None,UPI,0
+151,40,3116,57853,Month-to-Month,Fiber,Debit Card,1
+152,22,1562,160989,Two Year,Fiber,UPI,0
+153,27,2656,101731,One Year,Fiber,Credit Card,0
+154,35,3482,157638,Two Year,None,Net Banking,0
+155,1,3794,67823,One Year,None,Debit Card,1
+156,35,1656,156878,Two Year,DSL,Net Banking,0
+157,37,1232,6759,One Year,DSL,Debit Card,0
+158,47,4830,178021,Month-to-Month,None,Credit Card,1
+159,14,1453,97374,One Year,None,Credit Card,1
+160,3,3039,138554,Two Year,None,Credit Card,0
+161,1,3824,29442,Two Year,None,Debit Card,0
+162,5,3801,169791,One Year,DSL,UPI,0
+163,26,2042,194138,Month-to-Month,None,Debit Card,0
+164,55,1691,98501,Month-to-Month,DSL,UPI,0
+165,14,3493,7079,One Year,None,Debit Card,1
+166,39,3181,138789,One Year,None,Debit Card,0
+167,27,1717,64676,Two Year,None,Credit Card,0
+168,9,2040,164024,Month-to-Month,DSL,Net Banking,0
+169,15,3736,178532,One Year,DSL,Net Banking,1
+170,15,2886,95397,Month-to-Month,Fiber,UPI,0
+171,26,4219,77847,One Year,None,Net Banking,1
+172,42,1888,98607,One Year,Fiber,Debit Card,0
+173,13,2356,154521,Month-to-Month,Fiber,Debit Card,0
+174,51,1865,169608,One Year,DSL,Credit Card,0
+175,32,999,69077,One Year,DSL,Credit Card,0
+176,39,2180,43258,Two Year,Fiber,Net Banking,0
+177,49,1010,184374,One Year,None,UPI,0
+178,52,4812,164937,One Year,DSL,Net Banking,0
+179,32,1824,142717,One Year,None,Net Banking,1
+180,4,1655,124771,Two Year,None,Net Banking,0
+181,30,2327,43000,Month-to-Month,Fiber,Net Banking,1
+182,37,3641,31737,Two Year,Fiber,Debit Card,0
+183,23,3986,16485,Two Year,Fiber,UPI,0
+184,39,2310,43565,Month-to-Month,Fiber,Debit Card,0
+185,45,3423,161594,Two Year,DSL,UPI,0
+186,15,2714,124614,Month-to-Month,DSL,Credit Card,0
+187,43,4686,70155,Two Year,Fiber,Net Banking,0
+188,29,1213,191240,Month-to-Month,DSL,Debit Card,0
+189,36,4102,57487,One Year,Fiber,UPI,0
+190,13,4634,134948,Two Year,None,Credit Card,0
+191,32,4022,17342,Two Year,None,Credit Card,1
+192,7,4768,45806,Two Year,None,Net Banking,1
+193,59,1743,53770,Two Year,Fiber,UPI,1
+194,51,4209,83623,One Year,None,Debit Card,1
+195,22,1581,108177,Two Year,DSL,Net Banking,0
+196,28,955,136026,One Year,None,Debit Card,0
+197,2,1394,80629,One Year,None,Credit Card,1
+198,42,1884,125993,One Year,None,Debit Card,0
+199,45,2458,188675,One Year,DSL,Debit Card,0
+200,57,3572,131944,Month-to-Month,Fiber,Net Banking,0
+201,53,2496,110947,Month-to-Month,DSL,Debit Card,0
+202,6,4785,31399,Two Year,Fiber,Net Banking,0
+203,28,1004,133177,Month-to-Month,Fiber,Credit Card,1
+204,28,1714,114575,Month-to-Month,None,Net Banking,0
+205,44,2031,115904,Two Year,Fiber,Net Banking,0
+206,44,3940,191178,Two Year,DSL,UPI,1
+207,20,1323,35678,Two Year,DSL,Debit Card,0
+208,30,1428,81218,Month-to-Month,Fiber,Credit Card,0
+209,11,633,68230,Month-to-Month,None,Net Banking,0
+210,58,2605,79055,Two Year,None,Credit Card,1
+211,55,4127,192445,One Year,DSL,UPI,1
+212,28,2352,167552,Two Year,None,Debit Card,0
+213,25,4675,77258,One Year,Fiber,Net Banking,1
+214,39,3433,44986,One Year,Fiber,Debit Card,0
+215,33,3784,160232,Two Year,DSL,UPI,1
+216,1,4798,90595,Two Year,Fiber,UPI,1
+217,57,3311,106358,Two Year,DSL,Credit Card,1
+218,27,1750,69929,Month-to-Month,Fiber,Net Banking,0
+219,57,4012,78506,One Year,DSL,Credit Card,1
+220,52,1756,39911,Month-to-Month,None,UPI,1
+221,13,3876,92127,Month-to-Month,Fiber,Debit Card,0
+222,41,3986,167893,Two Year,Fiber,Credit Card,1
+223,3,4084,196607,Month-to-Month,DSL,Credit Card,0
+224,39,1896,118453,Two Year,DSL,Debit Card,1
+225,6,4137,89458,One Year,Fiber,Credit Card,0
+226,8,3830,17175,Two Year,DSL,Debit Card,1
+227,27,3203,124235,Month-to-Month,Fiber,Net Banking,0
+228,9,970,59771,Month-to-Month,None,Debit Card,0
+229,37,1853,132157,Two Year,DSL,Net Banking,0
+230,33,3283,126300,Two Year,Fiber,Debit Card,0
+231,51,3331,91925,Month-to-Month,None,UPI,0
+232,42,857,71358,One Year,None,UPI,0
+233,44,3519,153399,One Year,Fiber,Net Banking,0
+234,24,1167,52057,Two Year,DSL,Net Banking,0
+235,15,4968,11150,One Year,Fiber,UPI,0
+236,59,1645,9425,Month-to-Month,None,Net Banking,1
+237,54,4685,21032,Two Year,Fiber,Debit Card,0
+238,32,4219,7198,Month-to-Month,DSL,Debit Card,1
+239,32,3245,196572,Month-to-Month,None,UPI,1
+240,24,1039,189466,One Year,Fiber,Credit Card,0
+241,41,3279,156151,Two Year,DSL,Debit Card,0
+242,52,4636,172292,Two Year,None,Net Banking,1
+243,49,4275,177946,One Year,DSL,Credit Card,0
+244,49,3008,149931,Month-to-Month,None,Credit Card,0
+245,58,3279,186532,Month-to-Month,Fiber,Debit Card,0
+246,52,1424,167491,Month-to-Month,DSL,Debit Card,1
+247,12,3456,123865,Month-to-Month,None,Credit Card,0
+248,39,2081,144777,Two Year,DSL,Credit Card,0
+249,2,3824,178952,Two Year,DSL,UPI,1
+250,3,4985,28236,One Year,Fiber,Net Banking,1
+251,49,755,92955,One Year,DSL,UPI,0
+252,37,2338,108145,Two Year,None,Debit Card,0
+253,49,2444,151430,Two Year,None,UPI,1
+254,56,509,99914,Month-to-Month,None,UPI,0
+255,17,3371,107870,Month-to-Month,None,UPI,0
+256,59,1297,121243,One Year,Fiber,UPI,0
+257,49,1515,19596,Two Year,DSL,Net Banking,1
+258,2,2324,169644,One Year,Fiber,Net Banking,0
+259,2,4969,137351,Two Year,DSL,Credit Card,1
+260,28,3636,199269,Month-to-Month,DSL,Debit Card,1
+261,54,2693,116496,One Year,DSL,UPI,0
+262,23,723,135273,One Year,Fiber,Credit Card,0
+263,37,4658,198588,Two Year,DSL,Credit Card,0
+264,32,4425,143155,Month-to-Month,Fiber,Credit Card,0
+265,33,4500,125674,One Year,None,Net Banking,0
+266,1,2133,125307,Month-to-Month,None,UPI,1
+267,19,2652,153843,One Year,DSL,UPI,0
+268,2,1010,166047,Month-to-Month,Fiber,Debit Card,1
+269,53,884,181720,Two Year,None,UPI,0
+270,44,904,184357,One Year,Fiber,UPI,0
+271,26,2500,24063,One Year,Fiber,Credit Card,0
+272,32,3256,72642,Month-to-Month,DSL,Debit Card,0
+273,6,2168,95093,Month-to-Month,None,UPI,1
+274,32,1960,173671,One Year,DSL,Net Banking,0
+275,55,4136,187992,Two Year,DSL,UPI,0
+276,4,3224,164601,Month-to-Month,None,Credit Card,0
+277,55,4678,40954,Month-to-Month,None,Net Banking,0
+278,11,2548,32856,Month-to-Month,Fiber,Credit Card,0
+279,56,4646,7573,One Year,None,UPI,0
+280,59,1216,40367,One Year,Fiber,Net Banking,1
+281,17,2323,104608,One Year,Fiber,Debit Card,0
+282,38,2581,65774,One Year,Fiber,Debit Card,1
+283,24,3919,28752,Two Year,None,Net Banking,0
+284,5,2074,60029,Two Year,DSL,Net Banking,0
+285,52,749,153757,One Year,Fiber,Credit Card,0
+286,34,1173,135282,Two Year,DSL,Net Banking,0
+287,6,2665,56693,Month-to-Month,DSL,Credit Card,0
+288,22,1270,121739,Month-to-Month,None,UPI,0
+289,11,4462,60961,Month-to-Month,DSL,Credit Card,0
+290,48,4863,131678,One Year,DSL,Net Banking,0
+291,16,2484,79532,Month-to-Month,None,Net Banking,0
+292,33,1577,86994,Two Year,Fiber,UPI,1
+293,9,735,61133,One Year,DSL,Net Banking,0
+294,59,888,66268,Two Year,None,Net Banking,0
+295,6,3537,174315,Month-to-Month,DSL,Debit Card,0
+296,16,2348,193456,Month-to-Month,DSL,Debit Card,0
+297,29,3314,36653,Month-to-Month,Fiber,UPI,0
+298,3,3874,162729,One Year,DSL,Credit Card,0
+299,20,3778,176024,Two Year,None,Debit Card,0
+300,59,1752,158252,One Year,DSL,Credit Card,0
+301,36,4481,126829,One Year,Fiber,Net Banking,0
+302,19,2622,133377,Month-to-Month,Fiber,Debit Card,0
+303,26,2650,6622,One Year,None,UPI,0
+304,3,1829,53756,One Year,Fiber,UPI,0
+305,19,1858,45809,Month-to-Month,DSL,UPI,0
+306,20,2982,21725,One Year,Fiber,Debit Card,1
+307,32,2517,197468,Month-to-Month,None,Credit Card,0
+308,7,1831,56226,Month-to-Month,Fiber,Net Banking,0
+309,52,4844,86182,Month-to-Month,Fiber,Credit Card,0
+310,41,4761,34402,Month-to-Month,Fiber,Credit Card,1
+311,33,1858,9263,One Year,None,Net Banking,0
+312,40,3677,182900,Month-to-Month,Fiber,Net Banking,0
+313,39,2628,52924,Month-to-Month,Fiber,Debit Card,0
+314,18,2680,79182,One Year,DSL,Debit Card,0
+315,40,637,195124,One Year,None,Debit Card,0
+316,1,3972,147736,Two Year,Fiber,Debit Card,0
+317,11,3332,40737,One Year,None,Debit Card,1
+318,28,4079,106332,One Year,Fiber,Net Banking,0
+319,57,3531,94563,Two Year,Fiber,Credit Card,1
+320,25,4664,165445,One Year,Fiber,Debit Card,1
+321,50,3093,172469,One Year,DSL,Debit Card,0
+322,23,4800,133575,One Year,DSL,Credit Card,0
+323,31,4318,106371,One Year,DSL,Debit Card,0
+324,30,4638,43709,Two Year,None,Credit Card,0
+325,42,4323,197192,One Year,None,Credit Card,0
+326,35,4542,155322,One Year,DSL,Net Banking,1
+327,7,2406,26172,Two Year,None,UPI,1
+328,16,1260,16555,Month-to-Month,Fiber,Net Banking,0
+329,26,3945,58276,Two Year,Fiber,UPI,0
+330,48,1399,62492,Month-to-Month,Fiber,UPI,1
+331,57,4955,189074,Two Year,DSL,UPI,1
+332,52,3447,94599,Two Year,None,Debit Card,1
+333,49,2219,160834,One Year,DSL,Net Banking,0
+334,2,780,16046,Month-to-Month,None,UPI,0
+335,1,3766,121021,One Year,Fiber,Credit Card,0
+336,48,2387,164841,Month-to-Month,DSL,Debit Card,0
+337,12,3766,189374,Two Year,None,Net Banking,0
+338,5,1166,159222,Two Year,None,UPI,0
+339,37,4688,9853,Month-to-Month,Fiber,Credit Card,0
+340,32,1171,125900,One Year,DSL,Net Banking,0
+341,59,2469,157864,One Year,DSL,Net Banking,0
+342,55,4656,64129,One Year,DSL,Debit Card,0
+343,9,3622,119130,One Year,Fiber,Net Banking,0
+344,41,4400,168059,Two Year,DSL,Debit Card,0
+345,35,1023,151922,Two Year,Fiber,UPI,0
+346,19,2893,148184,Two Year,Fiber,Debit Card,1
+347,48,3617,126789,Two Year,Fiber,Credit Card,0
+348,16,3093,160130,Two Year,None,Debit Card,0
+349,3,2468,181492,One Year,DSL,Credit Card,0
+350,20,2253,43890,One Year,DSL,Debit Card,1
+351,24,2796,71017,One Year,Fiber,Net Banking,0
+352,54,2761,183376,One Year,Fiber,UPI,0
+353,56,2786,168993,Two Year,DSL,Credit Card,0
+354,33,4702,137596,Two Year,Fiber,Debit Card,0
+355,24,3378,105424,Two Year,DSL,Debit Card,0
+356,52,4643,20048,Month-to-Month,None,Debit Card,0
+357,11,4144,171183,One Year,Fiber,Net Banking,1
+358,49,4932,173976,One Year,DSL,Net Banking,0
+359,8,2555,59912,Two Year,Fiber,Credit Card,1
+360,36,1776,39008,One Year,DSL,Credit Card,1
+361,38,3266,136132,One Year,DSL,Net Banking,0
+362,40,802,88559,Two Year,Fiber,Credit Card,1
+363,20,1138,60337,Month-to-Month,None,UPI,0
+364,35,555,115616,Month-to-Month,DSL,UPI,0
+365,48,1025,18350,Month-to-Month,DSL,Net Banking,0
+366,25,4623,29354,Two Year,DSL,Credit Card,0
+367,35,2625,50186,One Year,None,Debit Card,0
+368,25,3787,33145,Two Year,None,UPI,0
+369,29,864,170092,Two Year,Fiber,Net Banking,0
+370,18,2146,91123,One Year,None,Credit Card,0
+371,46,1418,25581,Month-to-Month,Fiber,Net Banking,0
+372,18,3297,93929,Month-to-Month,Fiber,Debit Card,0
+373,2,2031,28051,Two Year,None,UPI,0
+374,54,3845,56474,Month-to-Month,Fiber,Net Banking,0
+375,35,2406,96748,Two Year,None,Net Banking,1
+376,16,3586,130995,Two Year,Fiber,Net Banking,0
+377,41,2575,74626,One Year,None,Debit Card,1
+378,36,1213,11960,One Year,None,Net Banking,0
+379,33,1562,171844,One Year,Fiber,Debit Card,0
+380,4,2476,157592,Two Year,DSL,Debit Card,0
+381,33,1796,185553,One Year,Fiber,Debit Card,0
+382,14,625,41408,Month-to-Month,None,UPI,0
+383,21,4096,99006,Month-to-Month,DSL,UPI,1
+384,48,3783,62134,Two Year,Fiber,Net Banking,0
+385,20,2103,156563,Two Year,Fiber,Net Banking,1
+386,56,566,137413,One Year,Fiber,UPI,1
+387,8,732,180695,Two Year,DSL,Credit Card,1
+388,7,2656,95327,Two Year,None,UPI,1
+389,3,1669,136410,Month-to-Month,Fiber,Debit Card,0
+390,17,2658,148326,Month-to-Month,Fiber,UPI,0
+391,33,4706,187932,One Year,Fiber,Debit Card,0
+392,48,1993,16344,Two Year,Fiber,Net Banking,0
+393,12,4507,137822,Two Year,Fiber,Credit Card,0
+394,59,2972,190828,Month-to-Month,None,Net Banking,1
+395,51,3160,72957,Two Year,None,Debit Card,0
+396,22,3239,110423,Month-to-Month,Fiber,Debit Card,0
+397,55,2261,63053,One Year,DSL,Debit Card,0
+398,22,4014,151968,Month-to-Month,None,Credit Card,0
+399,46,2475,191833,Two Year,DSL,UPI,0
+400,30,2862,198624,One Year,None,Net Banking,1
+401,38,1376,82454,Month-to-Month,Fiber,Net Banking,0
+402,38,4312,95600,Month-to-Month,None,UPI,0
+403,45,3948,127732,One Year,Fiber,Net Banking,0
+404,51,1812,164007,One Year,None,Credit Card,0
+405,54,1960,42641,Month-to-Month,Fiber,Net Banking,0
+406,8,3209,34711,Two Year,Fiber,Debit Card,0
+407,27,2824,75342,Month-to-Month,Fiber,UPI,0
+408,27,2233,111896,One Year,Fiber,Credit Card,0
+409,34,2105,148254,Month-to-Month,DSL,UPI,0
+410,21,3063,92833,One Year,Fiber,Credit Card,0
+411,30,3921,61276,One Year,DSL,Debit Card,0
+412,33,4017,24541,Two Year,DSL,UPI,0
+413,28,2897,99457,One Year,Fiber,Net Banking,0
+414,47,4235,49813,One Year,DSL,Credit Card,1
+415,33,3370,173270,Two Year,None,UPI,0
+416,5,1660,144892,One Year,Fiber,Net Banking,0
+417,48,742,29070,Two Year,DSL,UPI,0
+418,19,3090,147194,Two Year,Fiber,UPI,0
+419,4,1563,85559,One Year,Fiber,UPI,0
+420,35,4824,46786,One Year,Fiber,Credit Card,0
+421,49,3095,142809,Month-to-Month,DSL,Net Banking,1
+422,17,1419,41062,Two Year,None,Debit Card,0
+423,44,505,190309,Month-to-Month,None,Credit Card,0
+424,28,967,56571,One Year,DSL,Credit Card,0
+425,30,4670,30510,Month-to-Month,Fiber,Credit Card,0
+426,29,503,24426,Two Year,DSL,Debit Card,0
+427,46,1145,42265,Month-to-Month,DSL,Net Banking,0
+428,53,617,153922,Two Year,DSL,Net Banking,1
+429,6,3428,71150,One Year,Fiber,Net Banking,0
+430,35,3051,92312,One Year,DSL,UPI,0
+431,41,4789,94613,Two Year,Fiber,UPI,1
+432,37,1346,79910,One Year,DSL,UPI,0
+433,24,3262,57375,One Year,None,Debit Card,1
+434,29,1641,126826,One Year,DSL,UPI,0
+435,49,2310,40435,One Year,DSL,Debit Card,1
+436,46,1223,101443,Two Year,None,Net Banking,0
+437,53,724,193204,Month-to-Month,Fiber,UPI,1
+438,31,4708,139055,Month-to-Month,Fiber,UPI,1
+439,35,2548,156734,One Year,DSL,Credit Card,0
+440,33,4915,28510,Month-to-Month,None,Debit Card,1
+441,52,2073,177070,Month-to-Month,Fiber,Net Banking,0
+442,21,2328,192918,One Year,DSL,Credit Card,0
+443,32,2417,99071,One Year,None,Credit Card,0
+444,23,4734,11640,Month-to-Month,Fiber,Net Banking,0
+445,33,2526,49547,Two Year,Fiber,Credit Card,0
+446,3,4244,59620,One Year,None,Debit Card,0
+447,18,1401,151389,Two Year,None,Debit Card,0
+448,25,2539,120608,Month-to-Month,None,UPI,1
+449,42,509,12564,One Year,None,Credit Card,1
+450,31,760,163417,Two Year,DSL,UPI,0
+451,54,2173,118824,One Year,None,Credit Card,0
+452,58,2719,84273,Month-to-Month,Fiber,Debit Card,0
+453,3,2560,79859,Two Year,Fiber,Debit Card,0
+454,40,4213,115017,Month-to-Month,DSL,Debit Card,0
+455,46,2119,128618,Month-to-Month,Fiber,Credit Card,0
+456,24,820,188465,One Year,Fiber,Debit Card,0
+457,50,1842,130341,Two Year,None,Credit Card,1
+458,32,2876,34430,Month-to-Month,Fiber,UPI,0
+459,47,3332,32788,Month-to-Month,DSL,Credit Card,0
+460,22,3324,184615,Two Year,None,UPI,0
+461,23,2494,149991,Month-to-Month,None,Credit Card,0
+462,2,3458,74346,Month-to-Month,DSL,UPI,0
+463,27,2538,101122,Two Year,None,Debit Card,0
+464,42,3990,44974,Two Year,None,UPI,0
+465,2,4177,112309,Two Year,DSL,Debit Card,0
+466,26,1618,21371,Two Year,None,Debit Card,1
+467,17,2104,50084,One Year,DSL,UPI,1
+468,40,4527,165701,Two Year,DSL,Credit Card,0
+469,33,735,187256,One Year,Fiber,Credit Card,0
+470,9,2469,66916,One Year,Fiber,Net Banking,0
+471,43,4929,78972,One Year,None,Credit Card,0
+472,54,2408,198259,Month-to-Month,None,Net Banking,0
+473,48,875,17984,One Year,DSL,Credit Card,0
+474,39,4030,38039,One Year,None,Credit Card,0
+475,29,3135,90431,Month-to-Month,DSL,Debit Card,0
+476,42,2070,88691,Month-to-Month,DSL,Net Banking,0
+477,55,3060,63606,Month-to-Month,None,Credit Card,1
+478,26,3891,146688,Two Year,DSL,Net Banking,1
+479,35,3465,107665,Month-to-Month,Fiber,Debit Card,1
+480,50,4143,110373,Month-to-Month,None,Debit Card,0
+481,25,4350,186144,One Year,Fiber,Net Banking,1
+482,24,1372,29574,Month-to-Month,None,Debit Card,0
+483,13,1752,139502,Two Year,DSL,UPI,1
+484,58,1814,148748,Month-to-Month,None,UPI,0
+485,7,3398,146888,Two Year,Fiber,Debit Card,1
+486,57,577,37733,Month-to-Month,DSL,UPI,0
+487,36,3121,7050,Month-to-Month,None,Credit Card,1
+488,45,4727,114996,Month-to-Month,None,Net Banking,1
+489,20,1100,38933,Month-to-Month,None,Credit Card,0
+490,1,1565,29951,Two Year,Fiber,Net Banking,0
+491,8,2636,37413,Two Year,Fiber,Debit Card,1
+492,46,2949,170873,One Year,None,Credit Card,0
+493,16,2843,191691,Two Year,DSL,Debit Card,1
+494,14,2363,168985,Month-to-Month,DSL,Debit Card,0
+495,12,1818,117573,One Year,Fiber,Net Banking,0
+496,51,4097,176672,One Year,DSL,Net Banking,0
+497,23,4262,193847,One Year,Fiber,Net Banking,0
+498,15,2690,171472,Month-to-Month,None,Credit Card,1
+499,28,1492,140566,Two Year,Fiber,UPI,0
+500,34,3212,127744,Month-to-Month,Fiber,Net Banking,0
